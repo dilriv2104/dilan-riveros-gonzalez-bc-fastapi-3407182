@@ -1,0 +1,15 @@
+# ============================================
+# PYPROJECT.TOML - Motorbike Rental API
+# ============================================
+
+[project]
+name = "motorbike-rental-api"
+version = "1.0.0"
+description = "API de alquiler de motos"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "fastapi==0.110.0",
+    "uvicorn==0.29.0"
+]
